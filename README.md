@@ -34,8 +34,8 @@
 
 ## Profiles
 The main difference is the profile based user interface, so to say, the DNA-style, and the larger focus on customization than original Joyetech firmware.
-Profile is the set of parameters of used atomizer, such as coil material, resistance, power and temperature values.
-The user have 8 profiles which can be edited with NFE Toolbox, and which can be assigned to his favourite atomizers.
+A profile is a set of parameters for an atomizer, such as coil material, resistance, power and temperature values.
+There are 8 profiles that can be edited with NFE Toolbox, which can be assigned to your favourite atomizers.
 
 ![](http://i.imgur.com/UjtY7Ir.png)
 
